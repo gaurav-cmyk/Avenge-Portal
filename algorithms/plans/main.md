@@ -2,4 +2,5 @@
 
 
 Index:
-1. [add algorithm](./plans/add.md)
+
+1. add algorithm  =>  [plan](../plans/add.md)  =>  [implementation](../implementations/add.py)
