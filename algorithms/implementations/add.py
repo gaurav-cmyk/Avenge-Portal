@@ -13,7 +13,7 @@ def add(a:int, b:int) -> int:
   - int - response of same data type
   """
 
-  if type(a) is not int or type(b) is not int:
+  if not isinstance(a, int) or isinstance(b, int):
     raise TypeError(f"Both arguments must be integers, got {type(a).__name__} and {type(b).__name__}")
 
   return a + b
